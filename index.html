@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smith IT & Secure & SmartHome</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome Ikonok -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header itemscope itemtype="https://schema.org/WPHeader">
+      <nav aria-label="Főmenü" class="navlinks" id="navlinks">
+          <ul id="ull">
+              <li><a onclick="removetoggle()" href="#home">Kezdőlap</a></li>
+              <li><a onclick="removetoggle()" href="#service">Szolgáltatásaink</a></li>
+              <li><a onclick="removetoggle()" href="#about">Rólunk</a></li>
+              <li><a onclick="removetoggle()" href="#contact">Kapcsolat</a></li>
+          </ul>
+          <div class="ham" id="ham" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars" id="hambi"></i>
+          </div>
+      </nav>
+  </header>
+
+  <section id="home" class="home">
+
+    <h1>IT & Biztonságtechnika & Okosotthon</h1>
+    <p>Te megálmodod mi megvalósítjuk</p>
+    <a href="#szolgaltatasok" class="btn">Szolgáltatásaink </a>
+
+  </section>
+
+  <section id="service" class="service">
+
+      <h2>Szolgáltatásaink</h2>
+
+    <div class="services">
+      <div class="card">
+        <i class="fas fa-video"></i>
+        <h3>Biztonságtechnika</h3>
+        <p>Kamera rendszerek, riasztók, beléptető rendszerek, kapumozgató rendszerek telepítése. automatizálása.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-network-wired"></i>
+        <h3>Informatika</h3>
+        <p>Hálózatok, szerverek telepítése üzemeltetése, IT megoldások kis és középvállalkozásoknak.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-house-signal"></i>
+        <h3>Okosotthon</h3>
+        <p>Automatizáció az egyszerű megoldásoktól az összetett rendszerekig, megálmodod mi megvalósítjuk.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>Rólunk</h2>
+
+    <div class="text">
+    <p>Nálunk a technológia nem bonyolultságot, hanem biztonságot, kényelmet és megbízhatóságot jelent.<br> Szakértő csapatunk azon dolgozik, hogy ügyfeleink otthona és vállalkozása mindig biztonságban legyen, informatikai rendszereik stabilan működjenek, és a mindennapjaikat megkönnyítő okosmegoldások valóban élhetőbbé tegyék környezetüket.<br>
+    Mi nem csak telepítünk és beüzemelünk, hanem együtt gondolkodunk ügyfeleinkkel meghallgatjuk elképzeléseiket, majd személyre szabott, hosszú távon is működő megoldásokat valósítunk meg.</p>
+    </div>
+  </section>
+
+
+<section id="contact">
+  <div class="contact-info">
+    <h2>Kovács Krisztián</h2>
+    <p>Email: kovacsk74@gmail.com | Telefon: +36 30 250 6390</p>
+  </div>
+
+  <form action="https://formsubmit.co/kovacsk74@gmail.com" method="POST" class="contact-form">
+    <!-- Rejtett mező a Formsubmit részére -->
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" value="https://pinczesbalint977.github.io/tesztkornyvede/thankyou.html">
+
+    <label for="name">Név:</label>
+    <input type="text" id="name" name="name" placeholder="Add meg a neved" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Add meg az emailed" required>
+
+    <label for="message">Üzenet:</label>
+    <textarea id="message" name="message" rows="5" placeholder="Írd ide az üzeneted" required></textarea>
+
+    <button type="submit">Küldés</button>
+  </form>
+</section>
+
+
+  <footer>
+    <p>2025© IT & Biztonságtechnika & Okosotthon. <br> Minden jog fenntartva.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
